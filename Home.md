@@ -1,0 +1,1 @@
+Welcome to the Computer Science Group 8 hotel-mgmt-system!
